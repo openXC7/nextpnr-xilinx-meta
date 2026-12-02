@@ -1,0 +1,42 @@
+{
+  "BUFMRCE": {
+    "bels": {
+      "BUFMRCE": {
+        "type": "BUFMRCE",
+        "class": "BEL",
+        "pins": {
+          "CE": {
+            "dir": "INPUT",
+            "wire": "CE"
+          },
+          "I": {
+            "dir": "INPUT",
+            "wire": "I"
+          },
+          "O": {
+            "dir": "OUTPUT",
+            "wire": "O"
+          }
+        }
+      }
+    },
+    "pips": [],
+    "pins": {
+      "CE": {
+        "primary": "CE",
+        "wire": "CE",
+        "dir": "INPUT"
+      },
+      "I": {
+        "primary": "I",
+        "wire": "I",
+        "dir": "INPUT"
+      },
+      "O": {
+        "primary": "O",
+        "wire": "O",
+        "dir": "OUTPUT"
+      }
+    }
+  }
+}
